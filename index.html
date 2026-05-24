@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+
+    <link rel="icon" href="./assets/images/logo.png" type="image/png" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div
+      class="sidebar position-fixed top-0 min-vh-100 d-flex closed"
+      id="sideBar"
+    >
+      <div
+        class="side-nav min-vh-100 d-flex flex-column justify-content-between p-4 closed"
+        id="sideNav"
+      >
+        <div class="links">
+          <ul class="list-unstyled d-flex flex-column gap-3 text-light">
+            <li class="nav-link" data-view="searchView" data-api="search">Search</li>
+            <li class="nav-link" data-view="categoriesView" data-api="categories">Categories</li>
+            <li class="nav-link" data-view="areaView" data-api="area">Area</li>
+            <li class="nav-link" data-view="ingredientsView" data-api="ingredients">Ingredients</li>
+            <li class="nav-link" data-view="contactView" data-api="contact">Contact Us</li>
+          </ul>
+        </div>
+        <div class="nav-footer">
+          <div class="icons d-flex text-light">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div class="footer text-light">
+            <p>Copyright Â© 2019 All Rights <br />Reserved.</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="side-header d-flex flex-column justify-content-between py-4 text-black px-2 align-items-center"
+      >
+        <img class="logo" src="./assets/images/logo.png" alt="logo" />
+        <div class="btns">
+          <i
+            class="fa-solid open-close-icon fa-2x fa-x text-black d-none"
+            id="closeBtn"
+          ></i>
+          <i
+            class="fa-solid open-close-icon fa-2x fa-align-justify"
+            id="openBtn"
+          ></i>
+        </div>
+        <div class="side-header-footer text-black">
+          <i class="fa-solid fa-globe d-block"></i>
+          <i class="fa-solid fa-share-nodes"></i>
+        </div>
+      </div>
+    </div>
+
+    <section id="mainView" class="view active">
+      <div class="container">
+        <div class="row py-5 g-4" id="rowData"></div>
+      </div>
+    </section>
+
+    <section id="mealDetails" class="view">
+      <div class="container">
+        <div class="row py-5 g-4" id="mealData">
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="searchView" class="view">
+      <div class="container w-75">
+        <div class="row py-4">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control bg-transparent text-white"
+              placeholder="Search By Name"
+              id="searchByName"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control bg-transparent text-white"
+              placeholder="Search By First Letter"
+              id="searchByLetter"
+            />
+          </div>
+        </div>
+        <div class="container">
+          <div class="row py-5 g-4" id="searchData">
+          
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categoriesView" class="view">
+      <div class="container">
+        <div class="row py-5 g-4" id="categoriesData">
+        
+        </div>
+      </div>
+    </section>
+
+    <section id="categoryMealsView" class="view">
+      <div class="container">
+        <div class="row py-5 g-4" id="categoryMealsData">
+      
+        </div>
+      </div>
+    </section>
+
+    <section id="contactView" class="view">
+      <div class="container">
+        <div class="row g-4">
+          <div class="contact min-vh-100 d-flex justify-content-center align-items-center">
+          <div class="container w-75 text-center">
+              <div class="row g-4">
+              <div class="col-md-6">
+                <input class="form-control" type="text" placeholder="Enter Your Name" id="nameInput">
+                <div class="alert alert-danger d-none mt-2" id="nameAlert">
+                  Special characters and numbers not allowed
+                </div>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="email" placeholder="Enter Your Email" id="emailInput">
+                <div class="alert alert-danger d-none mt-2" id="emailAlert">
+                  Email not valid *exemple@yyy.zzz
+                </div>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="tel" placeholder="Enter Your Phone" id="phoneInput">
+                <div class="alert alert-danger d-none mt-2" id="phoneAlert">
+                  Enter valid Phone Number
+                </div>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="number" placeholder="Enter Your Age" id="ageInput">
+                <div class="alert alert-danger d-none mt-2" id="ageAlert">
+                  Enter valid age
+                </div>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="password" placeholder="Enter Your Password" id="passwordInput">
+                <div class="alert alert-danger d-none mt-2" id="passwordAlert">
+                  Enter valid password *Minimum eight characters, at least one letter and one number:*
+                </div>
+              </div>
+              <div class="col-md-6">
+                <input class="form-control" type="password" placeholder="Repassword" id="repasswordInput">
+                <div class="alert alert-danger d-none mt-2" id="repasswordAlert">
+                 Enter valid Repassword
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-outline-danger disabled mt-3" id="submitBtn">Submit</button>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="areaView" class="view">
+      <div class="container">
+        <div class="row py-5 g-4" id="areaData">
+        
+        </div>
+      </div>
+    </section>
+
+    <section id="areaMealsView" class="view">
+      <div class="container">
+        <div class="row py-5 g-4" id="areaMealsData">
+        
+        </div>
+      </div>
+    </section>
+
+    <section id="ingredientsView" class="view">
+      <div class="container">
+        <div class="row py-5 g-5" id="ingredientsData">
+      
+        </div>
+      </div>
+    </section>
+
+    <section id="ingredientMealsView" class="view">
+      <div class="container">
+        <div class="row py-5 g-3" id="ingredientMealsData">
+       
+        </div>
+      </div>
+    </section>
+
+      <div class="inner-loading-screen justify-content-center align-items-center d-none" id="loader">
+        <i class="fa fa-spinner fa-spin fa-5x cursor-pointer"></i>
+      </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+    background-color: #0D0D0D;
+}
+.sidebar{
+    z-index: 99;
+    transition: transform 0.6s ease;
+}
+.side-nav{
+    background-color: #0D0D0D;
+}
+.sidebar.closed{
+    transform: translateX(-80%);
+}
+.sidebar.closed .links li{
+    opacity: 0;
+   transform: translateY(30px);
+    transition: 0.5s all ease;
+}
+.sidebar:not(.closed) .links li{
+    opacity: 1;
+    transform: translateY(0);
+}
+.links ul li{
+    cursor: pointer;
+    font-size: 18px;
+    transform: translateY(30px);
+    transition: all 0.5s;
+    opacity: 0;
+}
+.side-header{
+    background-color: white;
+}
+.side-header img{
+    width: 50px;
+}
+.nav-footer .icons i{
+    font-size: 18px;
+    padding-bottom: 2px;
+    cursor: pointer;
+}
+.nav-footer .footer p{
+    font-size: 18px;
+}
+.side-header .open-close-icon{
+    cursor: pointer;
+    font-size: 2em;
+    font-weight: 900;
+}
+.side-header-footer i{
+    cursor: pointer;
+    font-weight: 900;
+}
+.view{
+    display: none;
+}
+.view.active{
+    display: block;
+}
+#searchView .form-control{
+    padding: 8px 10px;
+}
+#searchView .form-control::placeholder{
+    color:#828583e3;
+    font-size: 17px;
+}
+.links li:nth-child(1) { transition-delay: 0.1s; }
+.links li:nth-child(2) { transition-delay: 0.2s; }
+.links li:nth-child(3) { transition-delay: 0.3s; }
+.links li:nth-child(4) { transition-delay: 0.4s; }
+.links li:nth-child(5) { transition-delay: 0.5s; }
+
+.cursor-pointer{
+    cursor: pointer;
+}
+.w-100{
+    width: 100%;
+}
+.meal-layer{
+    background-color: #f9f6f6ca;
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    transition: 0.5s;
+}
+.meal:hover .meal-layer{
+    top: 0;
+}
+h1,h2,h3,h4,h5,h6{
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+    font-weight: 500;
+}
+p{
+    margin-bottom: 1rem;
+    font-size: 18px;
+}
+h1,h2,h4,h5,h6{
+    color: #f9f6f6;
+}
+#mealDetails h3,p{
+    color: #f9f6f6;
+}
+.fo-18{
+    font-size: 19px;
+}
+.inner-loading-screen{
+    background-color: #0d0d0d;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+}
+.fa-spin{
+    color: #f9f6f6;
+}
+.category-layer{
+    background-color: #f9f6f6ca;
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    transition: 0.5s;
+}
+.category:hover .category-layer{
+    top: 0;
+}
+.contact input{
+    padding: 8px;
+}
+.contact .btn.disabled{
+    cursor: none;
+}
+.contact .btn.enabled{
+    cursor: pointer;
+}
+.fa-4x{
+    font-size: 4em;
+}
